@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Generador de Saludos Personalizados</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="container">
+        <!-- Encabezado -->
+        <header class="header">
+            <h1>✨ Generador de Saludos</h1>
+            <p class="subtitle">Crea mensajes personalizados para tus redes sociales en segundos</p>
+        </header>
+
+        <!-- Sección principal -->
+        <main class="main-content">
+            <!-- Formulario -->
+            <section class="form-section card">
+                <h2 class="section-title">📝 Completa los datos</h2>
+                <form id="saludoForm" class="saludo-form">
+                    <!-- Quién saluda -->
+                    <div class="form-group">
+                        <label for="nombreSaluda">👤 Tu nombre (quién saluda)</label>
+                        <input type="text" id="nombreSaluda" placeholder="Ej: Carlos" required>
+                    </div>
+
+                    <!-- Quién recibe -->
+                    <div class="form-group">
+                        <label for="nombreRecibe">🎯 Nombre de quién recibe el saludo</label>
+                        <input type="text" id="nombreRecibe" placeholder="Ej: María" required>
+                    </div>
+
+                    <!-- Tipo de saludo -->
+                    <div class="form-group">
+                        <label for="tipoSaludo">🎉 Tipo de saludo</label>
+                        <select id="tipoSaludo" required>
+                            <option value="" disabled selected>Selecciona una ocasión</option>
+                            <option value="cumpleanos">🎂 Cumpleaños</option>
+                            <option value="aniversario">💍 Aniversario</option>
+                            <option value="felicitacion">🏆 Felicitación / Logro</option>
+                            <option value="agradecimiento">🙏 Agradecimiento</option>
+                            <option value="bienvenida">👋 Bienvenida</option>
+                            <option value="motivacional">💪 Motivacional</option>
+                            <option value="amistad">🤝 Amistad</option>
+                            <option value="amor">❤️ Amor / Romántico</option>
+                        </select>
+                    </div>
+
+                    <!-- Tono del mensaje -->
+                    <div class="form-group">
+                        <label for="tono">🎭 Tono del mensaje</label>
+                        <select id="tono" required>
+                            <option value="calido">🌟 Cálido y cercano</option>
+                            <option value="formal">👔 Formal y profesional</option>
+                            <option value="divertido">😄 Divertido y ocurrente</option>
+                            <option value="inspirador">🚀 Inspirador</option>
+                            <option value="breve">⚡ Breve y directo</option>
+                        </select>
+                    </div>
+
+                    <!-- Detalle adicional -->
+                    <div class="form-group">
+                        <label for="detalle">💬 Detalle o mensaje extra (opcional)</label>
+                        <textarea id="detalle" rows="3" placeholder="Ej: Espero que tengas un día increíble lleno de sorpresas..."></textarea>
+                    </div>
+
+                    <!-- Botón generar -->
+                    <button type="submit" class="btn-generate">
+                        ✨ Generar saludo
+                    </button>
+                </form>
+            </section>
+
+            <!-- Resultado -->
+            <section class="result-section card" id="resultSection" style="display: none;">
+                <h2 class="section-title">📋 Tu saludo generado</h2>
+                <div class="result-box" id="resultBox">
+                    <p id="saludoGenerado"></p>
+                </div>
+                <div class="result-actions">
+                    <button class="btn-copy" id="btnCopy" title="Copiar al portapapeles">
+                        📋 Copiar saludo
+                    </button>
+                    <button class="btn-regenerate" id="btnRegenerate">
+                        🔄 Generar otro
+                    </button>
+                    <button class="btn-share" id="btnShareWhatsApp" title="Compartir por WhatsApp">
+                        💬 WhatsApp
+                    </button>
+                </div>
+                <div class="copy-feedback" id="copyFeedback">✅ ¡Copiado al portapapeles!</div>
+            </section>
+        </main>
+
+        <!-- Footer -->
+        <footer class="footer">
+            <p>🚀 Ideal para Facebook, Instagram, WhatsApp, Twitter y más</p>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
